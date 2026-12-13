@@ -7,12 +7,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
       - id: file_changes
-        uses: trilom/file-changes-action@v1.2.4
-      - uses: ruby/setup-ruby@v1
+        uses: trilom/file-changes-action@a6ca26c14274c33b15e6499323aac178af06ad4b # v1.2.4
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
         with:
           ruby-version: 3.0
           bundler-cache: true
@@ -37,8 +37,8 @@ jobs:
       max-parallel: 4
 
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-ruby@v1
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-ruby@e932e7af67fc4a8fc77bd86b744acd4e42fe3543 # v1
       - name: Install deps
         run: bundle install --jobs 4 --retry 3
 
